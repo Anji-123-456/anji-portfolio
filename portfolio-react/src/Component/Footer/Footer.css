@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+.footer{
+    background-color:  #3a3a42;
+    padding-top: 6rem;
+}
+.footer-container{
+    background-color:  #2e2e36;
+    display: flex;
+    align-items: center;
+    color:#fff;
+    gap:60px;
+    padding:9px 9%;
+    padding-bottom: 3rem;
+    padding-top: 2rem;
+    justify-content: center;
+}
+.footer-container p{
+    font-size: 1.2rem;
+}
+.footer-container span{
+   
+    color: 	#4be1a0;
+     text-shadow: 1px 1px 3px #1a1a1f;
+     font-family: "Josefin Sans", sans-serif;
+     font-size: 4rem;
+}
+.footer-container .icon{
+    cursor: pointer;
+    background-color:#3a3a42;
+    width:50px;
+    height:50px;
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    color: #fbbf24;
+    transition: 0.5s ease;
+}
+.footer-container .icon:hover{
+    background-color: #fbbf24;
+    color:black
+}
+.footer-container {
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 2rem 5%;
+  text-align: center;
+}
+
+.footer-container span {
+  font-size: 2.5rem;
+}
+
+.footer-container p {
+  font-size: 1rem;
+  width: 100%;
+}
+
+.footer-container .icon {
+  width: 40px;
+  height: 40px;
+  padding: 1.2rem;
+}

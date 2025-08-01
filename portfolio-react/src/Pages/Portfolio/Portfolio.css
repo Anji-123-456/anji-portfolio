@@ -1,0 +1,92 @@
+.portfolio{
+    background-color: #3a3a42;
+    color:#fff
+}
+.portfolio-container{
+    padding:18px 18%;
+    padding-top: 6rem;
+}
+.portfolio-container img{
+    width:450px;
+    object-fit: cover;
+    height: 500px;
+}
+.port{
+    display: flex;
+    align-items: center;
+    gap:400px;
+    padding-top: 7rem;
+}
+
+.port1{
+    display: flex;
+    flex-direction: column;
+}
+.port1 .h1a{
+    width: 300%;
+    font-size: 2.3rem;
+    padding-bottom: 1rem;
+
+}
+.note {
+  position: relative;
+  font-size: 1.1rem;
+  color: #e2e2e2;
+  margin-bottom: 0.5rem;
+  padding-left: 1.5rem;
+  color:#4be1a0;
+  font-weight: 700;
+}
+.note::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: #e2e2e2;
+  font-size: 1.1rem;
+  color:#4be1a0;
+  font-weight: 500;
+}
+.port1 button{
+    outline: none;
+    border: none;
+    padding:0.7rem 1.6rem;
+    border-radius: 5px;
+    background:linear-gradient(135deg, #fcd34d, #fbbf24);
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+.port1 button:hover{
+     background: linear-gradient(to right, #ffda77, #ffd166);
+}
+@media (max-width: 768px) {
+  .portfolio-container {
+    padding: 2rem 5%;
+  }
+
+  .port {
+    flex-direction: column;
+    gap: 2rem;
+    text-align: center;
+  }
+
+  .portfolio-container img {
+     width:350px;
+    object-fit: cover;
+    height: 500px;
+  }
+
+  .port1 {
+    align-items: center;
+  }
+
+  .port1 .h1a {
+    width: 100%;
+    font-size: 1.8rem;
+  }
+
+  .port1 button {
+    margin-top: 1rem;
+  }
+
+}
